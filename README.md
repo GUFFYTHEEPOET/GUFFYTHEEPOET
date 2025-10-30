@@ -25,9 +25,9 @@ I combine technology, creativity, and entrepreneurship to build interactive webs
 
 
 ## 💻 Skills
-- **Languages:** HTML, CSS, JavaScript, C#  
+- **Languages:** HTML, CSS, JavaScript, C#, TypeScript,MySQL 
 - **Frameworks & Libraries:** React, .NET  
-- **Tools & Platforms:** Git, VS Code, Figma, Firebase, Wix  
+- **Tools & Platforms:** Git, VS Code, Figma, Firebase, 
 - **Other:** 3D Web Design, UI/UX, Animation, GSAP  
 
 
